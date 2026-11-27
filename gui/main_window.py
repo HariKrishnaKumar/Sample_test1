@@ -1,15 +1,3 @@
-"""PySide6 Graphical User Interface for Student Gradebook & Performance Analyzer.
-
-Provides a clean, tabbed desktop interface:
-- Dashboard: Overview of class metrics, top/bottom performers, grade distribution.
-- Students: View, search, add, edit, and delete student records.
-- Marks: Select student and enter/update marks for configured subjects.
-- Result: View detailed subject marks and calculated results for a student.
-- Class Summary: Detailed class performance table and statistics.
-
-All button callbacks call core.grade_service functions.
-"""
-
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (
     QComboBox,

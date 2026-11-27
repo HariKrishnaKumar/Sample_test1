@@ -244,3 +244,39 @@ This project was built specifically for intermediate Python education:
 - **Direct SQL:** Clean parameterised SQL queries inside `student_repository.py`.
 - **Reusable Service Layer:** CLI and GUI are pure presentation layers interacting with `core/grade_service.py`.
 - **Zero Hidden Logic:** Program flow is transparent and accessible for any intermediate student to inspect and extend.
+
+## 10. Version Control and GitHub Workflow
+
+Git and GitHub are used throughout the project to manage the source code, keep track of changes, and make collaboration easier. Git helps maintain different versions of the code, while GitHub provides an online platform to store the project and manage development activities.
+
+### Repository Management
+
+The project uses GitHub to organize and manage its source code. The `main` branch contains the latest stable version of the application, while new features and updates are developed in separate branches. Once a feature is completed, it is submitted through a Pull Request so that the changes can be reviewed before being merged into the main branch.
+
+### Branch Naming Convention
+
+To keep the repository organized and make it easier to identify different types of changes, the following branch naming convention is used:
+
+- `main` – Contains the main and stable version of the application.
+- `feature/feature-name` – Used when adding new features or functionality.
+- `fix/issue-name` – Used for fixing bugs or resolving existing issues.
+
+### Commit Message Convention
+
+Each commit includes a short and meaningful message explaining what has been changed. This makes it easier to understand the project's development history and identify specific updates when needed.
+
+Some examples of commit messages include:
+
+- `Add student registration functionality`
+- `Improve subject mark validation`
+- `Add GUI dashboard`
+- `Update project documentation`
+- `Fix incomplete student result calculation`
+
+### Issues and Task Tracking
+
+GitHub Issues are used to keep track of bugs, development tasks, and possible improvements. This helps organize the work, identify problems that need attention, and monitor the progress of planned updates.
+
+### Version Releases
+
+Git tags and GitHub Releases are used to mark stable versions of the application. This makes it easier to identify important project updates, keep track of different releases, and return to an earlier version if necessary.
